@@ -1,0 +1,22 @@
+# Private notes -- not for the public repo.
+for_me_readme.md
+
+# Build directories
+build/
+build-*/
+cmake-build-*/
+
+# CMake-generated
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# Large generated result artifacts (regenerate via README instructions);
+# keep the small committed plots under results/*.png.
+results/*.csv
+
+# Editor/OS cruft
+.vscode/
+.idea/
+*.swp
+.DS_Store
